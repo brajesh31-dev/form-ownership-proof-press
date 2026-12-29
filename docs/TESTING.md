@@ -1,0 +1,3 @@
+# Verification
+
+Independent ordered descriptor oracle checks648 states,256 valid priors against all648 drafts (165,888 Apply comparisons,65,280 changed), exact duplicate order, validity and malformed receipts. Hosted eight Chromium journeys inspect real .form, form attribute, DOM position, .elements, local FormData order, required validation, disabled and unowned, keyboard/touch, actual SVG route/dash, Apply rejection/history/no-op/Undo/Reset, CSP, all routes/custom404, strict viewport overflow, local GET-only/no errors. Pages gated on actual tests; CodeQL full JS extraction/Actions. Hosted outcomes pending.
